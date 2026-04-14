@@ -1,7 +1,8 @@
 # Python Classes Practice Assignments
 
-These assignments help you practice Python classes from beginner to intermediate level.
-  Refer to the `main.py` file within the `pythonClasses` folder for my solutions.
+These assignments help you practice Python classes from beginner to intermediate level.  
+Refer to the `main.py` file inside the `pythonClasses` folder for solutions.
+
 ---
 
 ## Assignment 1: Basic Class (Beginner)
@@ -74,5 +75,4 @@ Passing: True
 Bob
 Average: 45.0
 Passing: False
----
 
